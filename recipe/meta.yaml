@@ -3,7 +3,7 @@
 
 package:
   name: r-symphony
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bd59288d1a253ca44ca3e7b664d237213f05722262ea0a6f1758ff09fb8437e9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
